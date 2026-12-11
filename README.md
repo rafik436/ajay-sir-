@@ -1,2 +1,0 @@
-# ajay-sir-
-HII
